@@ -28,7 +28,7 @@ winget install --id SMPlayer.SMPlayer -e --source winget
 winget install --id Spotify.Spotify -e --source winget
 winget install --id Tarma.PublishOrPerish -e --source winget
 winget install --id TheDocumentFoundation.LibreOffice -e --source winget
-winget install --id TrackerSoftware.PDF-XChangeEditor -e --source winget
+winget install --id TrackerSoftware.PDF-XChangeEditor -e --source winget # PDF-XChange Editor
 winget install --id Wacom.WacomTabletDriver -e --source winget
 winget install --id Zoom.Zoom -e --source winget
 
