@@ -194,6 +194,10 @@ function install_astral_uv() {
     curl -LsSf https://astral.sh/uv/install.sh | sh
 }
 
+function install_antigravity_cli() {
+    curl -fsSL https://antigravity.google/cli/install.sh | bash
+}
+
 function install_nodejs() {
     # Download and install fnm:
     curl -o- https://fnm.vercel.app/install | bash -s -- --install-dir $HOME/.fnm --skip-shell --release latest

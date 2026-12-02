@@ -44,6 +44,7 @@ install_docker_engine
 # install_homebrew
 # install_miniconda
 install_astral_uv
+install_antigravity_cli
 install_nodejs
 install_gurobi_optimizer
 install_rclone
